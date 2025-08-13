@@ -1,0 +1,62 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Unit test / coverage reports
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Logs
+*.log
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Spark specific
+spark-warehouse/
+data/
+logs/
+*.parquet
+*.checkpoint*
+*.snappy.parquet
+
+# Delta Lake
+_delta_log/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local environment files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
